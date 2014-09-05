@@ -11,6 +11,7 @@ Mac版の実行方法
 - ckit/ckitcore.so として、ビルド結果の ckitcore.dylib への シンボリックリンクを作成
 - システム環境設定 > セキュリティとプライバシー > プライバシー > アクセシビリティ に、Terminal.app を D&Dして登録する。
 - python3.4 keyhac_main.py -d で実行
+- 終了方法 : Terminal で Ctrl-C または、Fn-Ctrl-C で KeyboardInterrupt を送るか、Keyhacのメインウインドウを閉じる。
 
 Note:
 設定スクリプトは ~/Library/Application Support/keyhac/config.py にあります。
