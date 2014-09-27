@@ -5,6 +5,8 @@ Mac版の実行方法
 
 - Python34をインストール (https://www.python.org/downloads/)
 - Pillowをインストール ( $ pip3.4 install Pillow )
+- docutilsをインストール ( $ pip3.4 install docutils )
+- pygmentsをインストール ( $ pip3.4 install pygments )
 - ckit の mac_port ブランチを clone
 - keyhac の mac_port ブランチを clone (ckitの隣のディレクトリになるように)
 - ckit/ckitcore/mac/ckitcore.xcodeproj を Xcode で開いてビルド
